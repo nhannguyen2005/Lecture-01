@@ -1,0 +1,9 @@
+# Runtime SQLite database files (recreated automatically on `npm start` with seeded sample users)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+node_modules/
